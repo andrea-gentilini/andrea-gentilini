@@ -5,10 +5,10 @@ I work on language model training, inference, and evaluation.
 
 ### Research
 
-- **TOUMAII** (*NeurIPS 2026 AABA4ET Workshop*) — 4.5M-pair tool-calling preference dataset and source-agnostic generation pipeline.<br>
-  [Paper](https://arxiv.org/abs/2611.26722) · [Code](https://github.com/tum-ai/toumaii-gen) · [Datasets](https://huggingface.co/collections/tum-ai/toumaii-generated-datasets)
-- **zip2zip++** (*Preprint, 2026*) — adaptive tokenization for language models.<br>
+- **zip2zip++** (*ICLR 2027, co-first author*) — adaptive tokenization for compressed LLM inference (1.25–1.27× token compression across 1B–14B models).<br>
   [Paper](https://arxiv.org/abs/2610.13605) · [Code](https://github.com/epfl-dlab/zip2zip-plus-plus) · [Models](https://huggingface.co/collections/epfl-dlab/zip2zip)
+- **TOUMAII** (*NeurIPS 2026 AABA4ET Workshop, co-first author*) — 4.5M-pair tool-calling preference dataset and source-agnostic generation pipeline.<br>
+  [Paper](https://arxiv.org/abs/2611.26722) · [Code](https://github.com/tum-ai/toumaii-gen) · [Datasets](https://huggingface.co/collections/tum-ai/toumaii-generated-datasets)
 
 ### Selected Projects
 
